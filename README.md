@@ -1,6 +1,7 @@
 # AI Code Reviewer
 
 An AI-powered code review bot built with Java Spring Boot and Claude API.
+Testing the AI code reviewer bot!
 
 ## What it does
 - Listens to GitHub Pull Request events via webhooks
